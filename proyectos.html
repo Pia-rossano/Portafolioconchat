@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="logo">
+            <a href="index.html">Mi Portafolio</a>
+        </div>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir menu de navegacion">
+        <label for="nav-toggle" class="nav-toggle-label">
+            <span></span>
+        </label>
+        <nav class="site-nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobremi.html">Sobre mi</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="color-stripes">
+        <div class="stripe stripe-one"></div>
+        <div class="stripe stripe-two"></div>
+    </div>
+    <main class="page-section">
+        <section class="page-card projects">
+            <h1>Proyectos</h1>
+            <p>
+                Aquí comparto los proyectos que me entusiasman y me permiten combinar mis intereses en lo digital con lo creativo.
+            </p>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <figure class="project-media">
+                        <img src="imagenes/proyecto1.jpg" alt="Mi emprendimiento de Cookies. Me gusta cocinar y me gusta darlas a conocer. ">
+                    </figure>
+                    <div class="project-body">
+                        <h2>Emprendimiento de Cookies</h2>
+                        <p>
+                            Me encanta cocinar y dar a conocer lo que hago.
+                        </p>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <figure class="project-media">
+                        <img src="imagenes/proyecto4.jpg" alt="Persona gestionando redes sociales desde el celular">
+                    </figure>
+                    <div class="project-body">
+                        <h2>Marketing digital</h2>
+                        <p>
+                            Me interesa todo lo relacionado con el marketing y la publicidad, y quiero seguir aprendiendo para trabajar en ello.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <div class="accessibility-panel" role="region" aria-label="Controles de accesibilidad">
+        <button type="button" class="accessibility-btn" data-action="decrease" aria-label="Achicar texto">A-</button>
+        <button type="button" class="accessibility-btn" data-action="increase" aria-label="Agrandar texto">A+</button>
+        <button type="button" class="accessibility-btn" data-action="theme" aria-label="Cambiar entre modo claro y oscuro" aria-pressed="false">Modo</button>
+    </div>
+    <div class="stripe stripe-bottom"></div>
+    <script src="accesibilidad.js"></script>
+</body>
+</html>

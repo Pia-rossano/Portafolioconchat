@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="logo">
+            <a href="index.html">Mi Portafolio</a>
+        </div>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir menu de navegacion">
+        <label for="nav-toggle" class="nav-toggle-label">
+            <span></span>
+        </label>
+        <nav class="site-nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobremi.html">Sobre mi</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="color-stripes">
+        <div class="stripe stripe-one"></div>
+        <div class="stripe stripe-two"></div>
+    </div>
+    <main class="hero">
+        <section class="hero-content">
+            <p class="hero-tagline">Hola, soy Maria Pia Rossano</p>
+            <h1>Bienvenido a mi espacio Portafolio</h1>
+            <p class="hero-description">
+                Tengo 21 años y soy de Santa teresita La costa. Hace 3 años que me mude a Buenos Aires donde actualmente estoy estudiando. 
+            </p>
+        </section>
+        <figure class="hero-photo">
+            <img src="imagenes/Yo1.jpg" />
+        </figure>
+    </main>
+    <div class="accessibility-panel" role="region" aria-label="Controles de accesibilidad">
+        <button type="button" class="accessibility-btn" data-action="decrease" aria-label="Achicar texto">A-</button>
+        <button type="button" class="accessibility-btn" data-action="increase" aria-label="Agrandar texto">A+</button>
+        <button type="button" class="accessibility-btn" data-action="theme" aria-label="Cambiar entre modo claro y oscuro" aria-pressed="false">Modo</button>
+    </div>
+    <div class="stripe stripe-bottom"></div>
+    <script src="accesibilidad.js"></script>
+</body>
+</html>

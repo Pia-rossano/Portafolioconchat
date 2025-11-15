@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="logo">
+            <a href="index.html">Mi Portafolio</a>
+        </div>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir menu de navegacion">
+        <label for="nav-toggle" class="nav-toggle-label">
+            <span></span>
+        </label>
+        <nav class="site-nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobremi.html">Sobre mi</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="color-stripes">
+        <div class="stripe stripe-one"></div>
+        <div class="stripe stripe-two"></div>
+    </div>
+    <main class="contacto">
+        <h1>Contactame</h1>
+        <form id="contact-form" novalidate>
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+            <label for="correo">Correo electronico</label>
+            <input type="email" id="correo" name="correo" placeholder="Tu correo" required>
+
+            <button type="submit">Enviar</button>
+        </form>
+        <p id="form-message" aria-live="polite"></p>
+    </main>
+
+    <script>
+        const form = document.getElementById('contact-form');
+        const message = document.getElementById('form-message');
+
+        form.addEventListener('submit', (event) => {
+            event.preventDefault();
+
+            const nombre = form.nombre.value.trim();
+            const correo = form.correo.value.trim();
+            const correoValido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo);
+
+            if (!nombre || !correo || !correoValido) {
+                message.textContent = 'Formulario no enviado: verifica que todos los campos esten completos y el correo sea valido.';
+                message.style.color = 'red';
+                return;
+            }
+
+            message.textContent = 'Formulario enviado correctamente.';
+            message.style.color = 'green';
+            form.reset();
+        });
+    </script>
+    <div class="accessibility-panel" role="region" aria-label="Controles de accesibilidad">
+        <button type="button" class="accessibility-btn" data-action="decrease" aria-label="Achicar texto">A-</button>
+        <button type="button" class="accessibility-btn" data-action="increase" aria-label="Agrandar texto">A+</button>
+        <button type="button" class="accessibility-btn" data-action="theme" aria-label="Cambiar entre modo claro y oscuro" aria-pressed="false">Modo</button>
+    </div>
+    <div class="stripe stripe-bottom"></div>
+    <script src="accesibilidad.js"></script>
+</body>
+</html>
